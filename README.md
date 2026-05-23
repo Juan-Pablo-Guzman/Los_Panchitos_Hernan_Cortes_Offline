@@ -1,3 +1,4 @@
+HEAD
 # Federated Learning with MNIST
 
 ## Team
@@ -49,3 +50,6 @@ Adds regularization to reduce divergence among local models.
 ## Conclusions
 
 Federated learning achieved competitive performance while maintaining decentralized data.
+
+# Los_Panchitos_Hernan_Cortes_Offline
+820a2a4fbf1a1a3c493375fa1a6204c19ff30d9e
